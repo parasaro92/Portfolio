@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Globe, Briefcase, MessageCircle, Camera, Video, Mail, Heart, Code, GlobeCheck } from 'lucide-react';
 import { portfolio } from '../../data/portfolio';
 import { cn } from '../../utils/helpers';
+import resume from '/Paras_Arora_Resume.pdf';
 
 const footerLinks = {
   navigate: [
@@ -13,7 +14,7 @@ const footerLinks = {
     { href: '#contact', label: 'Contact' },
   ],
   resources: [
-    { href: '/src/utils/Paras_Arora_Resume.pdf', icon: Code, label: 'Resume', external: true },
+    { href: resume, icon: Code, label: 'Resume', external: true },
     { href: 'https://github.com/parasaro92', icon: Globe, label: 'GitHub', external: true },
     { href: 'https://linkedin.com/in/parasaro92', icon: Briefcase, label: 'LinkedIn', external: true },
     // { href: 'https://twitter.com/parasaro92', icon: MessageCircle, label: 'Twitter', external: true },

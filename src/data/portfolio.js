@@ -1,3 +1,5 @@
+import resume from '/Paras_Arora_Resume.pdf';
+
 export const portfolio = {
   name: "Paras Arora",
   title: "Software Developer",
@@ -5,7 +7,7 @@ export const portfolio = {
   email: "parasarora85@gmail.com",
   location: "Mississauga, CA",
   avatar: "/avatar.jpg",
-  resumeUrl: "/src/utils/Paras_Arora_Resume.pdf",
+  resumeUrl: resume,
   socialLinks: {
     github: "https://github.com/parasaro92",
     linkedin: "https://linkedin.com/in/parasaro92",
